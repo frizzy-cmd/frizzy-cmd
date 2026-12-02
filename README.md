@@ -1,6 +1,6 @@
 # <img width="48" height="48" align="center" src="https://cdn.discordapp.com/emojis/1240055805772955779.webp?size=96"> Hey there!
 
-<img src="./ben.png" align="right" width="345" />
+<img src="https://github.com/user-attachments/assets/6015bd4f-f125-442a-9058-9d835d067858" align="right" width="345" />
 
 ![Profile views counter](https://komarev.com/ghpvc/?username=frizzy-cmd&color=blueviolet&style=flat-square)
 
