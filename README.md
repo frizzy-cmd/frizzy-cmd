@@ -16,11 +16,11 @@ _I make stuff & things :)_
 
 ## <img width="48" height="48" align="center" src="https://cdn.discordapp.com/emojis/836289639735492691.webp?size=96"> What am I up to?
 - **Web development:** I like making websites. It's usually my main thing, It's compatible with everything and only needs a browser! (usually) I host them on Cloudflare Workers/Pages, I rarely use databases unless i'm making something big, so that's that.
-- **Gane development & Game modding:** Tinkering with Luau, C++, C, and sometimes with game engines too! You can *probably* know me by me creating **Calamus Toolkit**, it's a mod menu sorta thing for OneShot, more details [here](https://nightregion.teaa.workers.dev/calamus-toolkit)!
+- **Gane development & Game modding:** Tinkering with Luau, C++, C, and sometimes with game engines too! You can *probably* know me by me creating **Calamus Toolkit**, it's a mod menu sorta thing for OneShot, more details [here](https://maylan.teaa.workers.dev/calamus-toolkit)!
 - **Systems & Reverse-engineering:** I also make stuff! (with real code! and not just web development..) Hot take, but usually **Python is my go-to** as its good for testing small stuff, but **for bigger scale projects**, or **projects that can't go with Python**, I'd go with _Rust_, _C++_ or _C_ (based on the project)
 <br>
 
-- ***Please*** visit my [site](https://nightregion.teaa.workers.dev/) [or homepage] for more projects that I won't put on GitHub! (psst.. ToS..)
+- ***Please*** visit my [site](https://maylan.teaa.workers.dev/) [or homepage] for more projects that I won't put on GitHub! (psst.. ToS..)
   
 </br>
 
